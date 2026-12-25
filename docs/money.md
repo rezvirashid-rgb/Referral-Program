@@ -19,7 +19,7 @@ The check runs when a product, price, commission or supplier changes. Only finan
 
 ## Commission terms
 
-- Percentage, fixed amount or tiers, and combinations of them. The desk screen offers percentage and fixed; tiers are set through the API.
+- Percentage, fixed amount or tiers, and combinations of them. The desk screen offers one of the three, plus an optional step payment; other combinations are set through the API.
 - Paid on: first sale, later payments, yearly renewals, upsells, cross-sells, or a fixed amount when a deal reaches a step.
 - A partner's team leader can receive an agreed part of the same commission, for one level only. The customer and the company pay nothing extra.
 - Optional limit on the number of payments, and optional maximum amount.
